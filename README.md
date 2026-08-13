@@ -16,7 +16,7 @@ scripts against systems you do not own or have explicit permission to test.
 |---|---|
 | **Vendor** | ZKTeco |
 | **Product** | ZKBio CVSecurity (web platform, v6600 line) |
-| **Version observed** | v6600 — auth 3.13.0, pers-web 3.16.x, system-web 3.16.0 |
+| **Version observed** | Confirmed live on ZKBioCVSecurity 6.7.1 and 6.8.1 (latest at time of writing) |
 | **Platform** | Windows x64 (service runs as `LocalSystem`) |
 | **Attack surface** | 8098 port, zero credentials |
 | **Impact** | Unauthenticated remote code execution as `NT AUTHORITY\SYSTEM`, persistent command channel, arbitrary file read/write |
